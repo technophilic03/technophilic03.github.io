@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: technophilic03.github.io/YL
+  baseUrl: technophilic03.github.io
   publishAssets: referenced
   ignorePatterns:
     - private
