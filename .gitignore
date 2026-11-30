@@ -12,3 +12,27 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Vault folders that stay off GitHub. Delete a line to let sync upload that folder.
+/content/📌  Immunology/
+/content/📌 Carciogenesis/
+/content/📌 Deep Learning/
+/content/📌 Projects Folder/
+/content/Algorithm/
+/content/attachments/
+/content/Biochem/
+/content/Bioinformatics/
+/content/Clinical informatics/
+/content/Concepts/
+/content/docs/
+/content/Excalidraw/
+/content/Genetics/
+/content/Immunology/
+/content/Machine Learning/
+/content/Meetings/
+/content/MetaScope/
+/content/Molecular Biology/
+/content/Quant/
+/content/R for data science/
+/content/Zotero/
+/content/Loosed Notes/
